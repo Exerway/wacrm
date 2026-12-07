@@ -5,8 +5,8 @@ export async function middleware(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request })
 
   const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    "https://lfcoomseaqoaozbmsylq.supabase.co",
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxmY29vbXNlYXFvYW96Ym1zeWxxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2MTkxMDYsImV4cCI6MjExMjE5NTEwNn0.xQ6rIg4ca4mGpj55HXjDY8-9_wTpoLuKo01ZAHbcIVs",
     {
       cookies: {
         getAll() {
